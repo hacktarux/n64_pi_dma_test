@@ -1,6 +1,6 @@
 BUILD_DIR=build
-N64_ROM_SAVETYPE = sram256k
 include $(N64_INST)/include/n64.mk
+N64_ROM_SAVETYPE = sram256k
 
 src = pi_dma_test.c
 obj = $(src:%.c=$(BUILD_DIR)/%.o) $(asm:%.S=$(BUILD_DIR)/%.o)
